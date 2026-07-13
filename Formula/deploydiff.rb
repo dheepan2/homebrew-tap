@@ -1,30 +1,30 @@
 class Deploydiff < Formula
   desc "Understand Kubernetes deployment changes before they happen"
   homepage "https://github.com/dheepan2/deploydiff"
-  version "0.1.2"
+  version "0.1.5"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/dheepan2/deploydiff/releases/download/v0.1.2/deploydiff_v0.1.2_darwin_arm64.tar.gz"
-      sha256 "a23731750aba5220390a598a19a2815a40f2c78fc5ca257b39d81f831e2e86b9"
+      url "https://github.com/dheepan2/deploydiff/releases/download/v0.1.5/deploydiff_v0.1.5_darwin_arm64.tar.gz"
+      sha256 "4f87098a1a892276a14dc852720faab37814b76ce7b75c16627be94d14f62d25"
     end
 
     on_intel do
-      url "https://github.com/dheepan2/deploydiff/releases/download/v0.1.2/deploydiff_v0.1.2_darwin_amd64.tar.gz"
-      sha256 "453e7bf64fbce50b588b4f10eaa12ccdf22303b5944de44f2dba6f7e44615810"
+      url "https://github.com/dheepan2/deploydiff/releases/download/v0.1.5/deploydiff_v0.1.5_darwin_amd64.tar.gz"
+      sha256 "a83d0f1e8f4d5d8b86f35a4fb4f51cd8a8d6ac63247bd5062fd75e99a7c44f51"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dheepan2/deploydiff/releases/download/v0.1.2/deploydiff_v0.1.2_linux_arm64.tar.gz"
-      sha256 "99f16ced318d4a9a368b28ac1d219865ee92ff734df562db0913f507555aa2bf"
+      url "https://github.com/dheepan2/deploydiff/releases/download/v0.1.5/deploydiff_v0.1.5_linux_arm64.tar.gz"
+      sha256 "b13490737157cf6b0a54d53fe425892e6410fcc55351ebf909729b1c1849885a"
     end
 
     on_intel do
-      url "https://github.com/dheepan2/deploydiff/releases/download/v0.1.2/deploydiff_v0.1.2_linux_amd64.tar.gz"
-      sha256 "f029840c64441b98c8b70ecfd356c636534f0447af47c8fabdc406aceaec5fc5"
+      url "https://github.com/dheepan2/deploydiff/releases/download/v0.1.5/deploydiff_v0.1.5_linux_amd64.tar.gz"
+      sha256 "aba4c2944decce6f50f5dca2620944a792f0f02f04614bf3e2476b04e4baca56"
     end
   end
 
